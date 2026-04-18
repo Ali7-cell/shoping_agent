@@ -1,0 +1,36 @@
+# FastAPI + Server
+fastapi
+uvicorn[standard]
+
+# MongoDB async driver
+motor
+pymongo
+
+# Pydantic v2
+pydantic
+pydantic-settings
+
+# Environment variables
+python-dotenv
+
+# Groq
+groq
+
+# Voice (ElevenLabs)
+elevenlabs
+
+# Search (SerpAPI)
+google-search-results
+
+# LangGraph
+langgraph
+langchain-core
+
+playwright
+beautifulsoup4
+
+# Utilities
+httpx
+python-multipart
+aiofiles
+certifi
